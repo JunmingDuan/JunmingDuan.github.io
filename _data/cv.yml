@@ -136,23 +136,26 @@
         - AMS Mathematical Reviews
     - title: Referee
       items:
-        - Journal of Computational Physics
-        - Journal of Computational and Applied Mathematics
-        - Communications in Nonlinear Science and Numerical Simulation
-        - International Journal for Numerical Methods in Engineering
-        - East Asian Journal on Applied Mathematics
-        - Communications in Computational Physics
-        - Journal of Scientific Computing
-        - International Journal of Computational Methods
-        - Computational Geosciences
-        - Numerical Methods for Partial Differential Equations
-        - AIAA Journal
-        - Computer Methods in Applied Mechanics and Engineering
-        - SIAM Journal on Scientific Computing
-        - Nature Communications Engineering
-        - Computers & Fluids
-        - Computer Physics Communications
         - Aerospace Science and Technology
+        - AIAA Journal
+        - Applied Mathematics Letters
+        - Communications in Computational Physics
+        - Communications in Nonlinear Science and Numerical Simulation
+        - Computational Geosciences
+        - Computer Methods in Applied Mechanics and Engineering
+        - Computer Physics Communications
+        - Computers & Fluids
+        - Computers and Mathematics with Applications
+        - East Asian Journal on Applied Mathematics
+        - International Journal of Computational Methods
+        - International Journal for Numerical Methods in Engineering
+        - Journal of Computational and Applied Mathematics
+        - Journal of Computational Physics
+        - Journal of Scientific Computing
+        - Mathematical Methods in the Applied Sciences
+        - Nature Communications Engineering
+        - Numerical Methods for Partial Differential Equations
+        - SIAM Journal on Scientific Computing
 
 - title: Skills
   type: list
