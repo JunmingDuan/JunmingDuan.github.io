@@ -17,10 +17,10 @@ nav_order: 10
       <hr>
     <!-- -->
     <h4>Assistant</h4>
-      <p><h5>Ms. Yunyun KONG</h5>
-      kongyunyun[at]cuhk.edu.cn<br>
-      Room 203, LEE Yin Yee Building (李贤义楼)<br>
-      <strong>Tel</strong>: +86 0755-235-19749<br></p>
+      <p><h5>Ms. Lu JIANG</h5>
+      jianglu[at]cuhk.edu.cn<br>
+      Room 404, Teaching D (教学楼D)<br>
+      <strong>Tel</strong>: +86 0755-235-19757<br></p>
       <hr>
     <!-- -->
     <h4>Mailing Address</h4>

@@ -70,7 +70,7 @@
       institution: École Polytechnique Fédérale de Lausanne (EPFL)
       department: Chair of Computational Mathematics and Simulation Science (MCSS)
       year: 2021.09 - 2023.09
-      items: 'Mentor: <a href="https://people.epfl.ch/jan.hesthaven/?lang=en" title="Hesthaven">Prof. Jan S. Hesthaven</a>'
+      items: 'Mentor: <a href="https://www.kit.edu/eb/president.php" title="Hesthaven">Prof. Jan S. Hesthaven</a>'
 
     - title: Visiting Scholar
       location: Hangzhou, P.R. China
@@ -82,19 +82,27 @@
 - title: Research Grants
   type: time_table
   contents:
+    - year: 2027 - 2029
+      title: Guangdong NSF General Program 广东省基础与应用基础研究基金自然科学基金面上项目 | PI (0.1M)
+      items:
+        - "Acknowledgement: Guangdong Basic and Applied Basic Research Foundation (No. )"
+    - year: 2027 - 2029
+      title: Shenzhen NSF General Program 深圳市基础研究专项自然科学基金计划面上项目 | PI (0.3M)
+      items:
+        - "Acknowledgement: Shenzhen Science and Technology Innovation Program (No. JCYJ20260611112702004)"
     - year: 2027 - 2030
-      title: NSFC General Research Program 国家自然科学基金面上项目 | PI
+      title: NSFC General Program 国家自然科学基金面上项目 | PI (0.44M)
       items:
         - "Acknowledgement: National Natural Science Foundation of China (No. 12671481)"
     - year: 2026.03 - 2026.10
-      title: Collaborative Double Major Programme (CDMP) Research and Innovation Scheme (CRIS) | PI
+      title: Collaborative Double Major Programme (CDMP) Research and Innovation Scheme (CRIS) | PI (60K)
       items:
         - "Project code: CRIS26029"
         - "Acknowledgement: 1+1+1 CUHK-CUHK(SZ)-GDSTC Joint Collaboration Fund (No. 2025A0505000079)"
     - year: 2026 - 2028
-      title: NSFC Excellent Young Scientists Fund (Overseas) 国家自然科学基金优秀青年科学基金项目(海外) | PI
+      title: NSFC Excellent Young Scientists Fund (Overseas) 国家自然科学基金优秀青年科学基金项目(海外) | PI (1M)
     - year: 2026 - 2028
-      title: University Development Fund (UDF) 大学发展基金项目 | PI
+      title: University Development Fund (UDF) 大学发展基金项目 | PI (2M)
       items: "Acknowledgement: University Development Fund (No. UDF01004388)"
 
 - title: Honors and Awards
