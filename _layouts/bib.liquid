@@ -99,9 +99,12 @@
       {% endif %}
     <!-- Title -->
     <br>
-    <span>{{ entry.title }}</span>
+    <span>{{ entry.title | escape }}</span>
     <br>
     <!-- Journal/Book title and date -->
+    {% assign entrytype = '' %}
+    {% assign entrymonth = '' %}
+    {% assign entryyear = '' %}
     {% assign proceedings = 'inproceedings,incollection' | split: ',' %}
     {% assign thesis = 'thesis,mastersthesis,phdthesis' | split: ',' %}
     {% assign preprints = 'misc' | split: ',' %}
@@ -165,7 +168,7 @@
         <a href="https://doi.org/{{ entry.doi }}" class="btn btn-sm z-depth-0" role="button">DOI</a>
       {% endif %}
       {% if entry.arxiv %}
-        <a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>
+        <a href="https://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>
       {% endif %}
       {% if entry.bibtex_show %}
         <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
@@ -300,7 +303,7 @@
     {% if entry.abstract %}
       <!-- Hidden abstract block -->
       <div class="abstract hidden">
-        <p>{{ entry.abstract }}</p>
+        <p>{{ entry.abstract | escape }}</p>
       </div>
     {% endif %}
 
